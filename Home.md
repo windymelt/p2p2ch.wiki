@@ -9,7 +9,7 @@ P2P技術により分散した2chライクな掲示板ソフトウェア
 1. 開発目的ですか？開発にはLinux/UNIX/Mac OSXをおすすめします。
 2. GitHubからこのレポジトリをクローンする。
 3. 別のディレクトリに最新版のPlay frameworkをダウンロードする。
-4. [ここ](https://gist.github.com/windymelt/7229756 play 2.1.0のエンコーディングをShift-JISに変更するdiff)を参考にPlayをShift-JISに対応させる。
+4. <s>[ここ](https://gist.github.com/windymelt/7229756 play 2.1.0のエンコーディングをShift-JISに変更するdiff)</s>[最新のパッチ](https://gist.github.com/windymelt/7893820)を参考にPlayをShift-JISに対応させる。
 5. Playをリコンパイルする。
 
 リコンパイル手順
