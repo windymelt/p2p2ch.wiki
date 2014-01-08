@@ -32,8 +32,15 @@ automatic-portmap = true // 自動的にルータのポートマップを行う�
 ```
 
 # ブラウザ側の設定
-「2ch互換板の追加」といった設定を探し、以下のURLを指定して登録する。
+「2ch互換板の追加」といった設定を探し、以下のURLを指定して登録する。（P2P2chが起動していないと登録できないブラウザもあるので、その場合は起動を先に行う）
 ```
 http://localhost:9000/bbs/
 ```
 なお、ポート番号は`http.port`の設定により変動する。
+
+# 起動
+Windowsの場合は`bin/p2p2ch`は`bin/p2p2ch.bat`になる。
+```
+$ bin/p2p2ch -Dconfig.file=conf/reference.conf -Dconfig.file=conf/application.conf
+```
+このスクリプトをショートカットなどとして登録しておくと便利である。その場合は`.conf`ファイルは絶対パスで指定すること。
